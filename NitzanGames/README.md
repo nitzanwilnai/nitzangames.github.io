@@ -1,8 +1,8 @@
-**nitzan.games LLC**
+*nitzan.games LLC*
 
 Create original and unique game experiences.
 
-email at contact@nitzan.games.
+For more info, contact us at contact@nitzan.games
 
 * * *
 
